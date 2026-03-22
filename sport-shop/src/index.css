@@ -1,0 +1,39 @@
+/* Erreurs et Vide */
+.error-container, .empty {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.spinner-icon {
+  animation: spin 1s linear infinite;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.cart-item-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.cart-item-info { flex: 1; margin-left: 20px; }
+
+.total-box {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 30px 0;
+  border-top: 2px solid #eee;
+  padding-top: 20px;
+}
+
+.btn-checkout {
+  background: var(--accent);
+  font-size: 1.1rem;
+}
