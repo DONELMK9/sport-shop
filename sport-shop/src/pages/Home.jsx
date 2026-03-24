@@ -8,7 +8,7 @@ export default function Home({ addToCart }) {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    // Appel API avec gestion d'erreur (Style défensif)
+    
     fetch("https://fakestoreapi.com/products/category/men's clothing")
       .then(res => {
         if (!res.ok) throw new Error("Impossible de joindre le serveur d'articles.");
